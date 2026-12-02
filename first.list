@@ -1,0 +1,55 @@
+# === 1. Google 日常网页（不含 YouTube / Drive 下载 / Play 商店） ===
+DOMAIN,google.com
+DOMAIN,www.google.com
+DOMAIN,scholar.google.com
+DOMAIN,translate.google.com
+DOMAIN,mail.google.com
+DOMAIN,accounts.google.com
+DOMAIN,calendar.google.com
+DOMAIN,docs.google.com
+DOMAIN,keep.google.com
+
+# === 2. GitHub 网页与代码拉推（不含 Release / ZIP 大文件下载） ===
+DOMAIN,github.com
+DOMAIN,api.github.com
+DOMAIN,gist.github.com
+DOMAIN,raw.githubusercontent.com
+DOMAIN,ssh.github.com
+
+# === 3. 技术文档、百科与开发检索（不含 Nix/Docker/镜像大包缓存） ===
+DOMAIN-SUFFIX,wikipedia.org
+DOMAIN-SUFFIX,stackoverflow.com
+DOMAIN-SUFFIX,stackexchange.com
+DOMAIN-SUFFIX,developer.mozilla.org
+DOMAIN-SUFFIX,docs.rs
+DOMAIN-SUFFIX,crates.io
+DOMAIN-SUFFIX,pkg.go.dev
+DOMAIN-SUFFIX,pypi.org
+DOMAIN-SUFFIX,npmjs.com
+DOMAIN,wiki.archlinux.org
+DOMAIN,search.nixos.org
+
+# === 4. 轻量社区与论坛（刻意不含视频/大图床 CDN） ===
+DOMAIN-SUFFIX,v2ex.com
+DOMAIN-SUFFIX,linux.do
+DOMAIN-SUFFIX,nodeseek.com
+DOMAIN-SUFFIX,news.ycombinator.com
+DOMAIN-SUFFIX,medium.com
+DOMAIN,reddit.com
+DOMAIN,www.reddit.com
+DOMAIN,old.reddit.com
+
+# === 5. X (Twitter) 网页时间线（刻意不含 video.twimg.com / pbs.twimg.com） ===
+DOMAIN,x.com
+DOMAIN,www.x.com
+DOMAIN,api.x.com
+DOMAIN,twitter.com
+DOMAIN,www.twitter.com
+DOMAIN,api.twitter.com
+
+# === 6. 云控制台 / 笔记 / 密码库（纯网页交互，流量几乎为零） ===
+DOMAIN-SUFFIX,cloudflare.com
+DOMAIN-SUFFIX,notion.so
+DOMAIN-SUFFIX,notion.site
+DOMAIN-SUFFIX,vercel.com
+DOMAIN-SUFFIX,bitwarden.com
