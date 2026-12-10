@@ -1,4 +1,4 @@
-# === 1. Google 日常网页（不含 YouTube / Drive 下载 / Play 商店） ===
+# === 1. Google 日常网页与登录（静态资源 gstatic/fonts 由 forceproxy 走大水管） ===
 DOMAIN,google.com
 DOMAIN,www.google.com
 DOMAIN,scholar.google.com
@@ -8,47 +8,67 @@ DOMAIN,accounts.google.com
 DOMAIN,calendar.google.com
 DOMAIN,docs.google.com
 DOMAIN,keep.google.com
+DOMAIN,oauth2.googleapis.com
+DOMAIN,apis.google.com
+DOMAIN,www.recaptcha.net
+DOMAIN,recaptcha.net
 
-# === 2. GitHub 网页与代码拉推（不含 Release / ZIP 大文件下载） ===
+# === 2. GitHub 网页与轻量交互（大仓 git clone 请注意 3Mbps 瓶颈） ===
 DOMAIN,github.com
 DOMAIN,api.github.com
 DOMAIN,gist.github.com
 DOMAIN,raw.githubusercontent.com
-DOMAIN,ssh.github.com
 
-# === 3. 技术文档、百科与开发检索（不含 Nix/Docker/镜像大包缓存） ===
+# === 3. 技术文档、百科与开发检索（不含大包/镜像下载 CDN） ===
 DOMAIN-SUFFIX,wikipedia.org
 DOMAIN-SUFFIX,stackoverflow.com
 DOMAIN-SUFFIX,stackexchange.com
 DOMAIN-SUFFIX,developer.mozilla.org
-DOMAIN-SUFFIX,docs.rs
-DOMAIN-SUFFIX,crates.io
-DOMAIN-SUFFIX,pkg.go.dev
 DOMAIN-SUFFIX,pypi.org
 DOMAIN-SUFFIX,npmjs.com
+DOMAIN,docs.python.org
+DOMAIN-SUFFIX,readthedocs.io
+DOMAIN,hub.docker.com
+DOMAIN,archlinux.org
 DOMAIN,wiki.archlinux.org
+DOMAIN,aur.archlinux.org
 DOMAIN,search.nixos.org
+DOMAIN,wiki.nixos.org
+DOMAIN,nixos.wiki
+DOMAIN,discourse.nixos.org
+DOMAIN,man7.org
 
-# === 4. 轻量社区与论坛（刻意不含视频/大图床 CDN） ===
-DOMAIN-SUFFIX,v2ex.com
-DOMAIN-SUFFIX,nodeseek.com
-DOMAIN-SUFFIX,news.ycombinator.com
-DOMAIN-SUFFIX,medium.com
+# === 4. 轻量社区与论坛（精准收窄，剥离 cdn.v2ex.com / miro.medium.com 等图床） ===
+DOMAIN,v2ex.com
+DOMAIN,www.v2ex.com
+DOMAIN,nodeseek.com
+DOMAIN,www.nodeseek.com
+DOMAIN,news.ycombinator.com
+DOMAIN,medium.com
 DOMAIN,reddit.com
 DOMAIN,www.reddit.com
 DOMAIN,old.reddit.com
+DOMAIN,linux.do
+DOMAIN,connect.linux.do
+DOMAIN,go.linux.do
 
-# === 5. X (Twitter) 网页时间线（刻意不含 video.twimg.com / pbs.twimg.com） ===
+# === 5. X (Twitter) 网页时间线与短链（不含 twimg 媒体与大 JS） ===
 DOMAIN,x.com
 DOMAIN,www.x.com
 DOMAIN,api.x.com
 DOMAIN,twitter.com
 DOMAIN,www.twitter.com
 DOMAIN,api.twitter.com
+DOMAIN,t.co
 
-# === 6. 云控制台 / 笔记 / 密码库（纯网页交互，流量几乎为零） ===
-DOMAIN-SUFFIX,cloudflare.com
-DOMAIN-SUFFIX,notion.so
-DOMAIN-SUFFIX,notion.site
+# === 6. 云控制台 / 过盾 / 密码库 / 运维检索 ===
+DOMAIN,dash.cloudflare.com
+DOMAIN,api.cloudflare.com
+DOMAIN,developers.cloudflare.com
+DOMAIN,challenges.cloudflare.com
 DOMAIN-SUFFIX,vercel.com
 DOMAIN-SUFFIX,bitwarden.com
+DOMAIN,bgp.he.net
+DOMAIN,bgp.tools
+DOMAIN,ip.sb
+DOMAIN,ipinfo.io
