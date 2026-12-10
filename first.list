@@ -1,4 +1,4 @@
-# === 1. Google 日常网页与登录（静态资源 gstatic/fonts 由 forceproxy 走大水管） ===
+# === 1. Google 日常网页与登录 ===
 DOMAIN,google.com
 DOMAIN,www.google.com
 DOMAIN,scholar.google.com
@@ -13,7 +13,7 @@ DOMAIN,apis.google.com
 DOMAIN,www.recaptcha.net
 DOMAIN,recaptcha.net
 
-# === 2. GitHub 网页与轻量交互（大仓 git clone 请注意 3Mbps 瓶颈） ===
+# === 2. GitHub 网页与轻量交互 ===
 DOMAIN,github.com
 DOMAIN,api.github.com
 DOMAIN,gist.github.com
@@ -38,7 +38,7 @@ DOMAIN,nixos.wiki
 DOMAIN,discourse.nixos.org
 DOMAIN,man7.org
 
-# === 4. 轻量社区与论坛（精准收窄，剥离 cdn.v2ex.com / miro.medium.com 等图床） ===
+# === 4. 轻量社区与论坛 ===
 DOMAIN,v2ex.com
 DOMAIN,www.v2ex.com
 DOMAIN,nodeseek.com
@@ -52,7 +52,7 @@ DOMAIN,linux.do
 DOMAIN,connect.linux.do
 DOMAIN,go.linux.do
 
-# === 5. X (Twitter) 网页时间线与短链（不含 twimg 媒体与大 JS） ===
+# === 5. X (Twitter) 网页时间线与短链 ===
 DOMAIN,x.com
 DOMAIN,www.x.com
 DOMAIN,api.x.com
